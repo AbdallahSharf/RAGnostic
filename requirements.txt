@@ -1,0 +1,12 @@
+gradio>=4.44.0,<6.0.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pymupdf>=1.24.0
+chromadb>=0.4.24
+langchain>=0.1.16
+langchain-community>=0.0.34
+sentence-transformers>=2.6.1
+python-dotenv>=1.0.1
+requests>=2.31.0
+pydantic>=2.6.4
+tiktoken>=0.6.0
